@@ -1,0 +1,13 @@
+{
+  "name": "fsd_mt2_name_rollno",
+  "version": "1.0.0",
+  "description": "Student Record Management REST API (Set A)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.22.3",
+    "mongoose": "^8.24.15"
+  }
+}
